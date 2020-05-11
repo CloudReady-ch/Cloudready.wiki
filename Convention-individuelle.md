@@ -16,11 +16,18 @@ Les ressources numériques que CloudReady met directement ou indirectement à ta
 * Framavox (instance Loomio), avec l'association Framasoft
 * Jitsi Meeting https://vidconf.tech4good.ch avec Free-solutions.ch 
 * Gmail et Google drive personnel
-* G-Suite de Google (uniquement pour les associations non-profit, ou éducation)
-* OneDrive et Office personnel de Microsoft
-* Office 365 PRO de Microsoft (uniquement pour les associations non-profit, ou éducation)
+* G-Suite de Google (uniquement pour les associations non-profit, ou éducation, sous réserve de leur validation)
+* OneDrive et Office personnel de Microsoft (pour des individus)
+* Shared Google-Drive de 30GB: Pour organisations soutenues par CloudReady (collectifs, startups) éthiquement engagées.
+* Office 365 PRO de Microsoft (uniquement pour les associations non-profit, ou éducation, sous réserve de leur validation)
 * #Slack
 * Discord
+* Mailchimp
+* Blog MEDIUM
+* Hébergement de base Infomaniak (associations non-profit sous réserve de leur validation)
+  * Site web
+  * emails en Suisse
+  * liste de diffusion, en Suisse
 * ... TK à compléter, longue liste...
 
 ## Contributions financières
