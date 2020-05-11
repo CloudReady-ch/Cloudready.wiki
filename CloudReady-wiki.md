@@ -4,5 +4,5 @@ _**Welcome to the CloudReady wiki! Salut :)**_
 
 # Conventions
 
-* Convention individuelle de mise à disposition de ressources numériques CloudReady
-* convention collective de mise à disposition de ressources numériques par CloudReady
+* [Convention individuelle](Convention individuelle) de mise à disposition de ressources numériques CloudReady
+* [convention collective](convention collective) de mise à disposition de ressources numériques par CloudReady
